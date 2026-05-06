@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #5b6947;
+  --color-primary-container: #e1f1c6;
+  --color-on-primary-container: #4e5b3b;
+  
+  --color-secondary: #815a5b;
+  --color-secondary-container: #fecbcb;
+  --color-on-secondary-container: #654142;
+  
+  --color-tertiary: #75614a;
+  --color-tertiary-container: #fde1c4;
+  --color-on-tertiary-container: #63503a;
+  
+  --color-surface: #fefee5;
+  --color-surface-container: #f5f6d9;
+  --color-surface-container-low: #fbfbe0;
+  --color-surface-container-high: #eff0d1;
+  --color-surface-container-highest: #e9eaca;
+  --color-surface-container-lowest: #ffffff;
+  
+  --color-on-surface: #373928;
+  --color-on-surface-variant: #646652;
+  
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+.organic-gradient {
+  background: linear-gradient(135deg, #5b6947 0%, #74845d 100%);
+}
+
+.scrolling-touch {
+  -webkit-overflow-scrolling: touch;
+}
+
+.ai-typing-dot {
+  animation: dot-pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes dot-pulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+

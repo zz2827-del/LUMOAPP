@@ -1,0 +1,8 @@
+{
+  "name": "Lumo",
+  "description": "An AI networking simulator for students to practice high-stakes conversations in a low-pressure environment.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
